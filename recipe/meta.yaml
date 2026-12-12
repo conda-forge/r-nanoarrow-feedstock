@@ -3,7 +3,7 @@
 
 package:
   name: r-nanoarrow
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7676ca1217b044e3faec31f38a5d6b0b9a6b5adc53f1d6a2168aea5ac744ea87
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
